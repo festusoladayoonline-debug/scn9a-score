@@ -1,0 +1,53 @@
+{
+  "stage": "06_train_finetune_seed44",
+  "package_build": "2026-12-27-audit4",
+  "utc": "2026-12-27T22:45:56.951476+00:00",
+  "python": "3.13.18 (main, Oct 26 2026, 15:28:15) [GCC 13.3.0]",
+  "platform": "Linux-6.6.159+-x86_64-with-glibc2.39",
+  "package_versions": {
+    "numpy": "2.4.6",
+    "pandas": "2.2.3",
+    "scipy": "1.16.3",
+    "sklearn": "1.6.1",
+    "rdkit": "2026.09.3",
+    "torch": "2.14.1+cu130",
+    "matplotlib": "3.10.0",
+    "requests": "2.34.2"
+  },
+  "output_root": "/content/drive/MyDrive/SCN9A_rebuild_outputs",
+  "mode": "finetune",
+  "seed": 44,
+  "smoke": false,
+  "device": "cuda",
+  "gpu": "Tesla T4",
+  "n_train": 5192,
+  "n_val": 1141,
+  "dropped_over_120_tokens": [
+    217,
+    17
+  ],
+  "dropped_unknown_tokens": [
+    0,
+    2
+  ],
+  "vocab_size": 40,
+  "vocab_source": "/content/drive/MyDrive/SCN9A_rebuild_outputs/results/vocab.json",
+  "epochs_requested": 60,
+  "epochs_run": 54,
+  "batch": 512,
+  "lr": 0.001,
+  "latent_noise": 0.1,
+  "patience": 8,
+  "batching": "length-bucketed mega-batch shuffle (same data/epochs, less padding)",
+  "resumed_from_epoch": null,
+  "elapsed_min_total": 0.6020397822062175,
+  "best_val_teacher_forced_loss": 0.03780736732950946,
+  "best_epoch": 45,
+  "history_file": "/content/drive/MyDrive/SCN9A_rebuild_outputs/results/history_finetune_seed44.csv",
+  "free_running_greedy_exact_match_val200": 0.95,
+  "note": "teacher-forced reconstruction loss, NOT LM perplexity; exact-match is the free-running check. Val loss under AMP autocast; generation/exact-match fp32. Seeded but not bitwise reproducible on CUDA (embedding scatter-add).",
+  "checkpoint_best": "/content/drive/MyDrive/SCN9A_rebuild_outputs/results/ae_finetune_seed44_best.pt",
+  "checkpoint_best_sha256": "cd672ebbc31cf686c0ef79af3be22b0352b859047a9fdf10ecaa0145811b515e",
+  "checkpoint_last": "/content/drive/MyDrive/SCN9A_rebuild_outputs/results/ae_finetune_seed44_last.pt",
+  "init": "/content/drive/MyDrive/SCN9A_rebuild_outputs/results/ae_pretrain_seed44_best.pt"
+}

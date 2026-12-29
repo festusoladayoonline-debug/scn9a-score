@@ -1,0 +1,66 @@
+{
+  "stage": "08_figures_audit",
+  "package_build": "2026-12-27-audit4",
+  "utc": "2026-12-28T18:57:18.327485+00:00",
+  "python": "3.13.18 (main, Oct 26 2026, 15:28:15) [GCC 13.3.0]",
+  "platform": "Linux-6.6.159+-x86_64-with-glibc2.39",
+  "package_versions": {
+    "numpy": "2.4.6",
+    "pandas": "2.2.3",
+    "scipy": "1.16.3",
+    "sklearn": "1.6.1",
+    "rdkit": "2026.09.3",
+    "torch": "2.14.1+cpu",
+    "matplotlib": "3.10.0",
+    "requests": "2.34.2"
+  },
+  "output_root": "/content/drive/MyDrive/SCN9A_rebuild_outputs",
+  "figures": [
+    "fig1_curation_flow.png",
+    "fig2_pic50_by_split.png",
+    "fig3_qsar_locked_test.png",
+    "fig4_calibration.png",
+    "fig5_ablation_validity_uniqueness.png",
+    "fig6_training_histories.png"
+  ],
+  "figure_sha256": {
+    "fig1_curation_flow.png": "3f059b2320266de1ed08f5c4829a2698c77a71fc6fe090b5be7f129f1254702f",
+    "fig2_pic50_by_split.png": "24e2e40de9c6a0cf4e4f28e23b9b707502eb04d0ba8ea8f0fc9b863a13415fdd",
+    "fig3_qsar_locked_test.png": "75e02639beeec088f9ec28bd49e27bc9b63dde048bb35cc3153ca01db728a605",
+    "fig4_calibration.png": "df9acd841c9303f5fd9232e0458259dc76b61ef038ec07516f0b620868eac345",
+    "fig5_ablation_validity_uniqueness.png": "88a0969897bfe90641f8807e50e97c45960eeed3f4d243901500529d6bf38ca3",
+    "fig6_training_histories.png": "9f147c4cc8af5f47d8faf090652ad4593c76bdf378bff3d66c4a577f7fe6a5d7"
+  },
+  "ablation_rows": 9,
+  "ablation_by_mode_mean": {
+    "finetune": {
+      "validity_mean": 0.43753333333333333,
+      "unique_novel_mean": 1782.6666666666667,
+      "internal_diversity_mean": 0.8094400119751667,
+      "scaffold_novel_frac_mean": 0.9070721500571484,
+      "pass_rule_mean": 0.0
+    },
+    "pretrain": {
+      "validity_mean": 0.20106666666666664,
+      "unique_novel_mean": 1725.6666666666667,
+      "internal_diversity_mean": 0.8524617921351823,
+      "scaffold_novel_frac_mean": 0.9997848074026253,
+      "pass_rule_mean": 0.0
+    },
+    "scratch": {
+      "validity_mean": 0.07896666666666667,
+      "unique_novel_mean": 631.3333333333334,
+      "internal_diversity_mean": 0.7399258012580722,
+      "scaffold_novel_frac_mean": 0.6308133660655532,
+      "pass_rule_mean": 6.333333333333333
+    }
+  },
+  "gates": {
+    "curation_flow_present": true,
+    "split_scaffold_disjoint_asserted_in_stage03": true,
+    "qsar_locked_test_reported": true,
+    "ablation_triage_manifests": 9,
+    "publishable_training_histories": 9,
+    "claim_gate": "Candidates may be claimed ONLY if finetune beats scratch AND pretrain-only on novelty/diversity at comparable validity across 3 seeds (see ablation_comparison.csv); otherwise report hypothesis not supported. Candidates = prioritised hypotheses, not inhibitors."
+  }
+}

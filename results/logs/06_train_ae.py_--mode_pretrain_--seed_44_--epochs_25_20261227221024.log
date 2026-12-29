@@ -1,0 +1,83 @@
+device=cuda Tesla T4
+loaded mode=pretrain train=1579397 val=5000
+vocab=40 src=/content/drive/MyDrive/SCN9A_rebuild_outputs/results/vocab.json
+encodable train=1579397 val=5000 dropped_long=(0, 0) dropped_unknown=(0, 0) batch=512 steps/epoch=3085 epochs=25
+gpu_mem_free_GB=15.5/15.6
+{'epoch': 0, 'train_tf_loss': 0.4309252969256483, 'val_tf_loss': 0.109073967262476, 'val_token_acc': 0.9638753136970017, 'lr': 0.000996057350657239, 'elapsed_min': 1.3965355078379313, 'grad_norm_mean': 0.9122830036973257, 'scaler_scale': 131072.0, 'val_latent_norm': 24.6132494140625, 'eta_min_remaining_this_run': 33.5}
+{'epoch': 1, 'train_tf_loss': 0.07259037258945755, 'val_tf_loss': 0.028013532607730585, 'val_token_acc': 0.9914366221987408, 'lr': 0.0009842915805643156, 'elapsed_min': 2.7949314157168073, 'grad_norm_mean': inf, 'scaler_scale': 131072.0, 'val_latent_norm': 23.7241455078125, 'eta_min_remaining_this_run': 32.1}
+{'epoch': 2, 'train_tf_loss': 0.029041269262180917, 'val_tf_loss': 0.013299012737335473, 'val_token_acc': 0.9960044908202351, 'lr': 0.0009648882429441258, 'elapsed_min': 4.17170680363973, 'grad_norm_mean': inf, 'scaler_scale': 131072.0, 'val_latent_norm': 23.5743390625, 'eta_min_remaining_this_run': 30.6}
+{'epoch': 3, 'train_tf_loss': 0.016125406670222598, 'val_tf_loss': 0.008259586533587722, 'val_token_acc': 0.9975289481794567, 'lr': 0.0009381533400219318, 'elapsed_min': 5.5545797427495325, 'grad_norm_mean': inf, 'scaler_scale': 65536.0, 'val_latent_norm': 23.0597599609375, 'eta_min_remaining_this_run': 29.2}
+{'epoch': 4, 'train_tf_loss': 0.011327844307526971, 'val_tf_loss': 0.005938316039206019, 'val_token_acc': 0.9983104389556642, 'lr': 0.0009045084971874737, 'elapsed_min': 6.9219193379084265, 'grad_norm_mean': 0.1853267131786872, 'scaler_scale': 262144.0, 'val_latent_norm': 22.9741033203125, 'eta_min_remaining_this_run': 27.7}
+{'epoch': 5, 'train_tf_loss': 0.008528300429086052, 'val_tf_loss': 0.004077286909851872, 'val_token_acc': 0.9988222603795184, 'lr': 0.0008644843137107057, 'elapsed_min': 8.320602063337962, 'grad_norm_mean': inf, 'scaler_scale': 65536.0, 'val_latent_norm': 22.4936607421875, 'eta_min_remaining_this_run': 26.3}
+{'epoch': 6, 'train_tf_loss': 0.0060045084651903745, 'val_tf_loss': 0.008204362269925434, 'val_token_acc': 0.9973418306696605, 'lr': 0.0008187119948743448, 'elapsed_min': 9.727086333433787, 'grad_norm_mean': 0.11032468526830937, 'scaler_scale': 131072.0, 'val_latent_norm': 23.173617578125, 'eta_min_remaining_this_run': 25.0}
+{'epoch': 7, 'train_tf_loss': 0.004524688782529661, 'val_tf_loss': 0.002192886765953289, 'val_token_acc': 0.9993615990842248, 'lr': 0.0007679133974894982, 'elapsed_min': 11.133165204524994, 'grad_norm_mean': inf, 'scaler_scale': 262144.0, 'val_latent_norm': 22.2516658203125, 'eta_min_remaining_this_run': 23.7}
+{'epoch': 8, 'train_tf_loss': 0.004505372008782731, 'val_tf_loss': 0.0022999399620428672, 'val_token_acc': 0.9992735437854973, 'lr': 0.0007128896457825362, 'elapsed_min': 12.525108857949574, 'grad_norm_mean': inf, 'scaler_scale': 131072.0, 'val_latent_norm': 22.279427734375, 'eta_min_remaining_this_run': 22.3}
+{'epoch': 9, 'train_tf_loss': 0.002742616786369435, 'val_tf_loss': 0.0016273233821568094, 'val_token_acc': 0.999559723506362, 'lr': 0.0006545084971874736, 'elapsed_min': 13.895254007975261, 'grad_norm_mean': 0.0578079050518512, 'scaler_scale': 524288.0, 'val_latent_norm': 21.9294802734375, 'eta_min_remaining_this_run': 20.8}
+{'epoch': 10, 'train_tf_loss': 0.0026800477137635167, 'val_tf_loss': 0.0010966001925545913, 'val_token_acc': 0.9997193237353058, 'lr': 0.0005936906572928624, 'elapsed_min': 15.266327214241027, 'grad_norm_mean': inf, 'scaler_scale': 262144.0, 'val_latent_norm': 22.0944880859375, 'eta_min_remaining_this_run': 19.4}
+{'epoch': 11, 'train_tf_loss': 0.0016800409004792596, 'val_tf_loss': 0.001894238413663478, 'val_token_acc': 0.9993726059965659, 'lr': 0.0005313952597646568, 'elapsed_min': 16.629138481616973, 'grad_norm_mean': 0.04315240943451175, 'scaler_scale': 524288.0, 'val_latent_norm': 21.484610546875, 'eta_min_remaining_this_run': 18.0}
+{'epoch': 12, 'train_tf_loss': 0.001936476504976591, 'val_tf_loss': 0.00260975968332307, 'val_token_acc': 0.9991964953991106, 'lr': 0.00046860474023534336, 'elapsed_min': 17.985584608713786, 'grad_norm_mean': inf, 'scaler_scale': 131072.0, 'val_latent_norm': 22.7704669921875, 'eta_min_remaining_this_run': 16.6}
+{'epoch': 13, 'train_tf_loss': 0.0010706532136740908, 'val_tf_loss': 0.0009130167450965939, 'val_token_acc': 0.9997468410161582, 'lr': 0.0004063093427071377, 'elapsed_min': 19.36404673655828, 'grad_norm_mean': 0.032767940379039205, 'scaler_scale': 262144.0, 'val_latent_norm': 21.36510390625, 'eta_min_remaining_this_run': 15.2}
+{'epoch': 14, 'train_tf_loss': 0.0010545760731256568, 'val_tf_loss': 0.0008014892590217555, 'val_token_acc': 0.9997413375599876, 'lr': 0.00034549150281252644, 'elapsed_min': 20.728536200523376, 'grad_norm_mean': 0.03400693673948415, 'scaler_scale': 1048576.0, 'val_latent_norm': 21.5345013671875, 'eta_min_remaining_this_run': 13.8}
+{'epoch': 15, 'train_tf_loss': 0.0007453300191672153, 'val_tf_loss': 0.0005550826917954072, 'val_token_acc': 0.9998569101395677, 'lr': 0.00028711035421746366, 'elapsed_min': 22.09559910297394, 'grad_norm_mean': 0.027785124693736073, 'scaler_scale': 2097152.0, 'val_latent_norm': 21.51866875, 'eta_min_remaining_this_run': 12.4}
+{'epoch': 16, 'train_tf_loss': 0.00058658416692403, 'val_tf_loss': 0.0004854443544273526, 'val_token_acc': 0.9999009377889314, 'lr': 0.00023208660251050156, 'elapsed_min': 23.454693102836607, 'grad_norm_mean': inf, 'scaler_scale': 4194304.0, 'val_latent_norm': 21.463160546875, 'eta_min_remaining_this_run': 11.0}
+{'epoch': 17, 'train_tf_loss': 0.00045208107903478985, 'val_tf_loss': 0.00032646550646400546, 'val_token_acc': 0.999895434332761, 'lr': 0.00018128800512565513, 'elapsed_min': 24.817241700490317, 'grad_norm_mean': inf, 'scaler_scale': 4194304.0, 'val_latent_norm': 21.3917544921875, 'eta_min_remaining_this_run': 9.7}
+{'epoch': 18, 'train_tf_loss': 0.00031726889710758646, 'val_tf_loss': 0.00030531931735930455, 'val_token_acc': 0.9999229516136133, 'lr': 0.00013551568628929433, 'elapsed_min': 26.181370278199513, 'grad_norm_mean': inf, 'scaler_scale': 4194304.0, 'val_latent_norm': 21.488788671875, 'eta_min_remaining_this_run': 8.3}
+{'epoch': 19, 'train_tf_loss': 0.00023354689924218473, 'val_tf_loss': 0.00025695385094421237, 'val_token_acc': 0.9999174481574429, 'lr': 9.549150281252634e-05, 'elapsed_min': 27.545054813226063, 'grad_norm_mean': inf, 'scaler_scale': 4194304.0, 'val_latent_norm': 21.506088671875, 'eta_min_remaining_this_run': 6.9}
+{'epoch': 20, 'train_tf_loss': 0.00016816137675528008, 'val_tf_loss': 0.0002261793604773805, 'val_token_acc': 0.9999284550697838, 'lr': 6.184665997806823e-05, 'elapsed_min': 28.90394241809845, 'grad_norm_mean': inf, 'scaler_scale': 8388608.0, 'val_latent_norm': 21.3787484375, 'eta_min_remaining_this_run': 5.5}
+{'epoch': 21, 'train_tf_loss': 0.0001216465495587168, 'val_tf_loss': 0.0002059340070230624, 'val_token_acc': 0.9999394619821248, 'lr': 3.511175705587433e-05, 'elapsed_min': 30.268829282124837, 'grad_norm_mean': inf, 'scaler_scale': 8388608.0, 'val_latent_norm': 21.3482609375, 'eta_min_remaining_this_run': 4.1}
+{'epoch': 22, 'train_tf_loss': 8.991883291804037e-05, 'val_tf_loss': 0.00020595486392507945, 'val_token_acc': 0.9999394619821248, 'lr': 1.570841943568452e-05, 'elapsed_min': 31.632723911603293, 'grad_norm_mean': inf, 'scaler_scale': 8388608.0, 'val_latent_norm': 21.3355576171875, 'eta_min_remaining_this_run': 2.8}
+{'epoch': 23, 'train_tf_loss': 7.16030452780824e-05, 'val_tf_loss': 0.00015807022189168158, 'val_token_acc': 0.9999559723506362, 'lr': 3.942649342761118e-06, 'elapsed_min': 32.99830487569173, 'grad_norm_mean': inf, 'scaler_scale': 8388608.0, 'val_latent_norm': 21.3290470703125, 'eta_min_remaining_this_run': 1.4}
+{'epoch': 24, 'train_tf_loss': 6.34694408558949e-05, 'val_tf_loss': 0.00015071295971012396, 'val_token_acc': 0.9999614758068067, 'lr': 0.0, 'elapsed_min': 34.35724623600642, 'grad_norm_mean': inf, 'scaler_scale': 8388608.0, 'val_latent_norm': 21.3799162109375, 'eta_min_remaining_this_run': 0.0}
+{
+  "stage": "06_train_pretrain_seed44",
+  "package_build": "2026-12-27-audit4",
+  "utc": "2026-12-27T22:45:14.288265+00:00",
+  "python": "3.13.18 (main, Oct 26 2026, 15:28:15) [GCC 13.3.0]",
+  "platform": "Linux-6.6.159+-x86_64-with-glibc2.39",
+  "package_versions": {
+    "numpy": "2.4.6",
+    "pandas": "2.2.3",
+    "scipy": "1.16.3",
+    "sklearn": "1.6.1",
+    "rdkit": "2026.09.3",
+    "torch": "2.14.1+cu130",
+    "matplotlib": "3.10.0",
+    "requests": "2.34.2"
+  },
+  "output_root": "/content/drive/MyDrive/SCN9A_rebuild_outputs",
+  "mode": "pretrain",
+  "seed": 44,
+  "smoke": false,
+  "device": "cuda",
+  "gpu": "Tesla T4",
+  "n_train": 1579397,
+  "n_val": 5000,
+  "dropped_over_120_tokens": [
+    0,
+    0
+  ],
+  "dropped_unknown_tokens": [
+    0,
+    0
+  ],
+  "vocab_size": 40,
+  "vocab_source": "/content/drive/MyDrive/SCN9A_rebuild_outputs/results/vocab.json",
+  "epochs_requested": 25,
+  "epochs_run": 25,
+  "batch": 512,
+  "lr": 0.001,
+  "latent_noise": 0.1,
+  "patience": 8,
+  "batching": "length-bucketed mega-batch shuffle (same data/epochs, less padding)",
+  "resumed_from_epoch": null,
+  "elapsed_min_total": 34.36705174446106,
+  "best_val_teacher_forced_loss": 0.0002261793604773805,
+  "best_epoch": 20,
+  "history_file": "/content/drive/MyDrive/SCN9A_rebuild_outputs/results/history_pretrain_seed44.csv",
+  "free_running_greedy_exact_match_val200": 1.27,
+  "note": "teacher-forced reconstruction loss, NOT LM perplexity; exact-match is the free-running check. Val loss under AMP autocast; generation/exact-match fp32. Seeded but not bitwise reproducible on CUDA (embedding scatter-add).",
+  "checkpoint_best": "/content/drive/MyDrive/SCN9A_rebuild_outputs/results/ae_pretrain_seed44_best.pt",
+  "checkpoint_best_sha256": "62be4e2d01a3ac04205b2f53ea3fa0db9fe7069b1f80a3717e9090339b9256ac",
+  "checkpoint_last": "/content/drive/MyDrive/SCN9A_rebuild_outputs/results/ae_pretrain_seed44_last.pt",
+  "init": null
+}

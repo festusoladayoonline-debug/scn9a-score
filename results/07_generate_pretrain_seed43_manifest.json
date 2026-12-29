@@ -1,0 +1,34 @@
+{
+  "stage": "07_generate_pretrain_seed43",
+  "package_build": "2026-12-27-audit4",
+  "utc": "2026-12-28T18:23:55.553958+00:00",
+  "python": "3.13.18 (main, Oct 26 2026, 15:28:15) [GCC 13.3.0]",
+  "platform": "Linux-6.6.159+-x86_64-with-glibc2.39",
+  "package_versions": {
+    "numpy": "2.4.6",
+    "pandas": "2.2.3",
+    "scipy": "1.16.3",
+    "sklearn": "1.6.1",
+    "rdkit": "2026.09.3",
+    "torch": "2.14.1+cu130",
+    "matplotlib": "3.10.0",
+    "requests": "2.34.2"
+  },
+  "output_root": "/content/drive/MyDrive/SCN9A_rebuild_outputs",
+  "n": 10000,
+  "batch": 256,
+  "temps": [
+    0.8,
+    1.0,
+    1.2
+  ],
+  "mix": "50% interp / 50% prior",
+  "file": "/content/drive/MyDrive/SCN9A_rebuild_outputs/results/generated_pretrain_seed43.smi",
+  "file_sha256": "642e12fa63e4dcd9325da5bbc80dda41c640d870f3a4ca33afd55abc92d6b1e3",
+  "checkpoint": "/content/drive/MyDrive/SCN9A_rebuild_outputs/results/ae_pretrain_seed43_best.pt",
+  "checkpoint_sha256": "646a59f93a3ac312f777e788e4c83f9f2f92a45d5fdb6fdf4640f40aca9fbc94",
+  "checkpoint_epoch": 20,
+  "seed_panel": 50,
+  "device": "cuda",
+  "gpu": "Tesla T4"
+}

@@ -1,0 +1,11 @@
+step,n
+00_records_retrieved,10554
+01_records_after_filters,9125
+02_records_standardised,9125
+03_unique_compounds_inchikey,7729
+04_compounds_multi_measurement,1145
+05_discordant_iqr_gt_1_flagged,79
+excl_data_validity_comment,61
+excl_no_smiles,6
+excl_potential_duplicate,529
+excl_relation_not_equal_censored,833

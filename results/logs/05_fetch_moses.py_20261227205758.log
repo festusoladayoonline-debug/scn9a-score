@@ -1,0 +1,1 @@
+SKIP 05_fetch_moses: MOSES-ready train/val + vocab match manifest sha256s (kept_train=1579397, vocab=40, build=None). --force to redo decontamination.

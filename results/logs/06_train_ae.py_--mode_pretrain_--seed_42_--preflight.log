@@ -1,0 +1,35 @@
+device=cuda Tesla T4
+loaded mode=pretrain train=1579397 val=5000 dropped_long=(0, 0)
+vocab=40 src=/content/drive/MyDrive/SCN9A_rebuild_outputs/results/vocab.json
+encodable train=2048 val=512 dropped_unknown=(0, 0) batch=512
+gpu_mem_free_GB=15.5/15.6
+Traceback (most recent call last):
+  File "/content/scn9a-colab-rebuild/src/06_train_ae.py", line 153, in <module>
+    if __name__=="__main__": main()
+                             ~~~~^^
+  File "/content/scn9a-colab-rebuild/src/06_train_ae.py", line 103, in main
+    logits,_=model(enc,din,lengths,latent_noise=a.latent_noise)
+             ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/dist-packages/torch/nn/modules/module.py", line 1783, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/dist-packages/torch/nn/modules/module.py", line 1794, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/content/scn9a-colab-rebuild/src/ae_model.py", line 53, in forward
+    return self.decode(z,dec_in),z
+           ~~~~~~~~~~~^^^^^^^^^^
+  File "/content/scn9a-colab-rebuild/src/ae_model.py", line 48, in decode
+    o,_=self.dec(self.drop(self.emb(dec_in)),(h.unsqueeze(0),c.unsqueeze(0)))
+        ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/dist-packages/torch/nn/modules/module.py", line 1783, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/dist-packages/torch/nn/modules/module.py", line 1794, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/usr/local/lib/python3.13/dist-packages/torch/nn/modules/rnn.py", line 1164, in forward
+    result = _VF.lstm(
+        input,
+    ...<7 lines>...
+        self.batch_first,
+    )
+RuntimeError: rnn: hx is not contiguous

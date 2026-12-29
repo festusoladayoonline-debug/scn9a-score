@@ -1,0 +1,75 @@
+device=cuda Tesla T4 checkpoint=/content/drive/MyDrive/SCN9A_rebuild_outputs/results/ae_finetune_seed43_best.pt
+256/10000 elapsed_min=0.0
+512/10000 elapsed_min=0.0
+768/10000 elapsed_min=0.0
+1024/10000 elapsed_min=0.0
+1280/10000 elapsed_min=0.0
+1536/10000 elapsed_min=0.0
+1792/10000 elapsed_min=0.0
+2048/10000 elapsed_min=0.0
+2304/10000 elapsed_min=0.0
+2560/10000 elapsed_min=0.0
+2816/10000 elapsed_min=0.0
+3072/10000 elapsed_min=0.0
+3328/10000 elapsed_min=0.0
+3584/10000 elapsed_min=0.0
+3840/10000 elapsed_min=0.0
+4096/10000 elapsed_min=0.0
+4352/10000 elapsed_min=0.0
+4608/10000 elapsed_min=0.0
+4864/10000 elapsed_min=0.0
+5120/10000 elapsed_min=0.0
+5376/10000 elapsed_min=0.0
+5632/10000 elapsed_min=0.0
+5888/10000 elapsed_min=0.0
+6144/10000 elapsed_min=0.0
+6400/10000 elapsed_min=0.0
+6656/10000 elapsed_min=0.0
+6912/10000 elapsed_min=0.0
+7168/10000 elapsed_min=0.0
+7424/10000 elapsed_min=0.0
+7680/10000 elapsed_min=0.0
+7936/10000 elapsed_min=0.0
+8192/10000 elapsed_min=0.0
+8448/10000 elapsed_min=0.0
+8704/10000 elapsed_min=0.0
+8960/10000 elapsed_min=0.0
+9216/10000 elapsed_min=0.1
+9472/10000 elapsed_min=0.1
+9728/10000 elapsed_min=0.1
+9984/10000 elapsed_min=0.1
+10000/10000 elapsed_min=0.1
+{
+  "stage": "07_generate_finetune_seed43",
+  "package_build": "2026-12-27-audit4",
+  "utc": "2026-12-28T18:26:09.118113+00:00",
+  "python": "3.13.18 (main, Oct 26 2026, 15:28:15) [GCC 13.3.0]",
+  "platform": "Linux-6.6.159+-x86_64-with-glibc2.39",
+  "package_versions": {
+    "numpy": "2.4.6",
+    "pandas": "2.2.3",
+    "scipy": "1.16.3",
+    "sklearn": "1.6.1",
+    "rdkit": "2026.09.3",
+    "torch": "2.14.1+cu130",
+    "matplotlib": "3.10.0",
+    "requests": "2.34.2"
+  },
+  "output_root": "/content/drive/MyDrive/SCN9A_rebuild_outputs",
+  "n": 10000,
+  "batch": 256,
+  "temps": [
+    0.8,
+    1.0,
+    1.2
+  ],
+  "mix": "50% interp / 50% prior",
+  "file": "/content/drive/MyDrive/SCN9A_rebuild_outputs/results/generated_finetune_seed43.smi",
+  "file_sha256": "44c10a13d42c3b29f28a2663e75287d73ae318372fc5cad4430cf7170c9c2aa1",
+  "checkpoint": "/content/drive/MyDrive/SCN9A_rebuild_outputs/results/ae_finetune_seed43_best.pt",
+  "checkpoint_sha256": "8d4124f5537602f015ada8f4c8db4d366d440d9c8d9703dafb64458f8bfc7265",
+  "checkpoint_epoch": 47,
+  "seed_panel": 50,
+  "device": "cuda",
+  "gpu": "Tesla T4"
+}

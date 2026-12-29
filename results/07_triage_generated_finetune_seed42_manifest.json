@@ -1,0 +1,32 @@
+{
+  "stage": "07_triage_generated_finetune_seed42",
+  "package_build": "2026-12-27-audit4",
+  "utc": "2026-12-28T18:25:59.200469+00:00",
+  "python": "3.13.18 (main, Oct 26 2026, 15:28:15) [GCC 13.3.0]",
+  "platform": "Linux-6.6.159+-x86_64-with-glibc2.39",
+  "package_versions": {
+    "numpy": "2.4.6",
+    "pandas": "2.2.3",
+    "scipy": "1.16.3",
+    "sklearn": "1.6.1",
+    "rdkit": "2026.09.3",
+    "torch": "2.14.1+cu130",
+    "matplotlib": "3.10.0",
+    "requests": "2.34.2"
+  },
+  "output_root": "/content/drive/MyDrive/SCN9A_rebuild_outputs",
+  "input": "/content/drive/MyDrive/SCN9A_rebuild_outputs/results/generated_finetune_seed42.smi",
+  "input_sha256": "593234afa100e0258585d9ce435c283546aeff72e74d7603bb1d64d59a69f537",
+  "generated": 10000,
+  "valid": 4334,
+  "validity": 0.4334,
+  "unique_valid": 1855,
+  "uniqueness_of_valid": 0.42801107521919707,
+  "unique_novel": 1795,
+  "scaffold_novel_frac_of_unique_novel": 0.916991643454039,
+  "internal_diversity_sampled": 0.8093332558965216,
+  "pass_preregistered_rule": 0,
+  "final_diverse_set": 0,
+  "median_MW_unique_novel": 531.5660000000001,
+  "median_QED_unique_novel": 0.30656046022823247
+}

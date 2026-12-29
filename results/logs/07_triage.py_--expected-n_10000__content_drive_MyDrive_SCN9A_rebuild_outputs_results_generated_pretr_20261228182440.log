@@ -1,0 +1,42 @@
+/content/scn9a-colab-rebuild/src/07_triage.py:35: FutureWarning: Downcasting object dtype arrays on .fillna, .ffill, .bfill is deprecated and will change in a future version. Call result.infer_objects(copy=False) instead. To opt-in to the future behavior, set `pd.set_option('future.no_silent_downcasting', True)`
+  df[c]=df[c].fillna(False).astype(bool)
+/content/scn9a-colab-rebuild/src/07_triage.py:35: FutureWarning: Downcasting object dtype arrays on .fillna, .ffill, .bfill is deprecated and will change in a future version. Call result.infer_objects(copy=False) instead. To opt-in to the future behavior, set `pd.set_option('future.no_silent_downcasting', True)`
+  df[c]=df[c].fillna(False).astype(bool)
+/content/scn9a-colab-rebuild/src/07_triage.py:35: FutureWarning: Downcasting object dtype arrays on .fillna, .ffill, .bfill is deprecated and will change in a future version. Call result.infer_objects(copy=False) instead. To opt-in to the future behavior, set `pd.set_option('future.no_silent_downcasting', True)`
+  df[c]=df[c].fillna(False).astype(bool)
+/content/scn9a-colab-rebuild/src/07_triage.py:35: FutureWarning: Downcasting object dtype arrays on .fillna, .ffill, .bfill is deprecated and will change in a future version. Call result.infer_objects(copy=False) instead. To opt-in to the future behavior, set `pd.set_option('future.no_silent_downcasting', True)`
+  df[c]=df[c].fillna(False).astype(bool)
+/content/scn9a-colab-rebuild/src/07_triage.py:35: FutureWarning: Downcasting object dtype arrays on .fillna, .ffill, .bfill is deprecated and will change in a future version. Call result.infer_objects(copy=False) instead. To opt-in to the future behavior, set `pd.set_option('future.no_silent_downcasting', True)`
+  df[c]=df[c].fillna(False).astype(bool)
+{
+  "stage": "07_triage_generated_pretrain_seed44",
+  "package_build": "2026-12-27-audit4",
+  "utc": "2026-12-28T18:25:09.170372+00:00",
+  "python": "3.13.18 (main, Oct 26 2026, 15:28:15) [GCC 13.3.0]",
+  "platform": "Linux-6.6.159+-x86_64-with-glibc2.39",
+  "package_versions": {
+    "numpy": "2.4.6",
+    "pandas": "2.2.3",
+    "scipy": "1.16.3",
+    "sklearn": "1.6.1",
+    "rdkit": "2026.09.3",
+    "torch": "2.14.1+cu130",
+    "matplotlib": "3.10.0",
+    "requests": "2.34.2"
+  },
+  "output_root": "/content/drive/MyDrive/SCN9A_rebuild_outputs",
+  "input": "/content/drive/MyDrive/SCN9A_rebuild_outputs/results/generated_pretrain_seed44.smi",
+  "input_sha256": "dffa29cc9e0ecd929d3c7f8679addd06382907b8e9a71a5ad5a4b3d7d5d76786",
+  "generated": 10000,
+  "valid": 1799,
+  "validity": 0.1799,
+  "unique_valid": 1549,
+  "uniqueness_of_valid": 0.8610339077265148,
+  "unique_novel": 1549,
+  "scaffold_novel_frac_of_unique_novel": 0.9993544222078761,
+  "internal_diversity_sampled": 0.8516442774339537,
+  "pass_preregistered_rule": 0,
+  "final_diverse_set": 0,
+  "median_MW_unique_novel": 427.91000000000014,
+  "median_QED_unique_novel": 0.4613689576042473
+}

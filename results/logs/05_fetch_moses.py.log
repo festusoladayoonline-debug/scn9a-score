@@ -1,0 +1,38 @@
+MOSES raw file /content/drive/MyDrive/SCN9A_rebuild_outputs/data/raw/moses_train.csv bytes=67916778
+MOSES kept=1584397 banned=0 train_overlap=2 dup=264 long=0 bad=0
+{
+  "stage": "05_fetch_moses",
+  "utc": "2026-12-27T19:55:32.613660+00:00",
+  "python": "3.13.18 (main, Oct 26 2026, 15:28:15) [GCC 13.3.0]",
+  "platform": "Linux-6.6.159+-x86_64-with-glibc2.39",
+  "package_versions": {
+    "numpy": "2.4.6",
+    "pandas": "2.2.3",
+    "scipy": "1.16.3",
+    "sklearn": "1.6.1",
+    "rdkit": "2026.09.3",
+    "torch": "2.14.1+cu130",
+    "matplotlib": "3.10.0",
+    "requests": "2.34.2"
+  },
+  "output_root": "/content/drive/MyDrive/SCN9A_rebuild_outputs",
+  "url": "https://media.githubusercontent.com/media/molecularsets/moses/master/data/train.csv",
+  "citation": "Polykovskiy et al. 2020 MOSES, Front Pharmacol 11:565644",
+  "raw_n": 1584663,
+  "raw_sha256": "49fe1aae29604ec0f5023ea34edc8789415f954138f2903dabd005a4b888a961",
+  "removed_val_test_overlap": 0,
+  "removed_train_overlap": 2,
+  "removed_duplicate_inchikey": 264,
+  "removed_over_120_tokens": 0,
+  "invalid": 0,
+  "kept_train": 1579397,
+  "kept_val": 5000,
+  "shuffle_seed": 20261227,
+  "train_file": "/content/drive/MyDrive/SCN9A_rebuild_outputs/data/processed/moses_train_ready.smi",
+  "train_sha256": "4741f4b78731022b3f43703e2742c57575dfc6f15e19a3a44a353eb170892e9d",
+  "val_file": "/content/drive/MyDrive/SCN9A_rebuild_outputs/data/processed/moses_val_ready.smi",
+  "val_sha256": "1aabc526d4124a7db4149404cff3de2880f12c372fb5ab0e89708ffc047d6e2c",
+  "vocab_file": "/content/drive/MyDrive/SCN9A_rebuild_outputs/results/vocab.json",
+  "vocab_size": 40,
+  "vocab_sha256": "650a451765a8c86da475f6c2043dc59e13c5f2fc2678988d318b5f4423540d30"
+}

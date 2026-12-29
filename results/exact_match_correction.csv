@@ -1,0 +1,10 @@
+mode,seed,manifest_field,manifest_value,count_implied_by_x200,corrected_exact_match_count_over_256
+pretrain,42,free_running_greedy_exact_match_val200,1.28,256,1.000000
+pretrain,43,free_running_greedy_exact_match_val200,1.275,255,0.996094
+pretrain,44,free_running_greedy_exact_match_val200,1.27,254,0.992188
+finetune,42,free_running_greedy_exact_match_val200,1.025,205,0.800781
+finetune,43,free_running_greedy_exact_match_val200,0.935,187,0.730469
+finetune,44,free_running_greedy_exact_match_val200,0.95,190,0.742188
+scratch,42,free_running_greedy_exact_match_val200,0.0,0,0.000000
+scratch,43,free_running_greedy_exact_match_val200,0.0,0,0.000000
+scratch,44,free_running_greedy_exact_match_val200,0.0,0,0.000000

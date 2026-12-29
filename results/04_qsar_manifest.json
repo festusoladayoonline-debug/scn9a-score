@@ -1,0 +1,107 @@
+{
+  "stage": "04_qsar",
+  "utc": "2026-12-27T18:16:51.365199+00:00",
+  "python": "3.13.18 (main, Oct 26 2026, 15:28:15) [GCC 13.3.0]",
+  "platform": "Linux-6.6.159+-x86_64-with-glibc2.39",
+  "package_versions": {
+    "numpy": "2.4.6",
+    "pandas": "2.2.3",
+    "scipy": "1.16.3",
+    "sklearn": "1.6.1",
+    "rdkit": "2026.09.3",
+    "torch": "2.14.1+cpu",
+    "matplotlib": "3.10.0",
+    "requests": "2.34.2"
+  },
+  "output_root": "/content/drive/MyDrive/SCN9A_rebuild_outputs",
+  "primary_model": "ExtraTrees(150) ECFP4+12desc, pre-registered; ridge is CV sensitivity only, never test-selected",
+  "feature_cache": "features_ecfp4_desc12_462748bb71cd0887.npy",
+  "descriptor_missing_cells": 0,
+  "cv_scaffold_regression": {
+    "n": 5409,
+    "R2": 0.6042291659299811,
+    "MAE": 0.4869049886901236,
+    "RMSE": 0.6341217105157368
+  },
+  "cv_scaffold_classification_uncalibrated": {
+    "n": 5409,
+    "AUC": 0.8660317722493178,
+    "MCC@0.5": 0.5477952867641438,
+    "Brier": 0.1419774330385673,
+    "prevalence": 0.6962469957478277
+  },
+  "cv_sensitivity_R2_mean": {
+    "ridge": -0.007724953017370861
+  },
+  "y_randomisation_R2_2_scaffold_folds": -0.24449565933960637,
+  "val_regression": {
+    "n": 1160,
+    "R2": 0.6876323000977891,
+    "MAE": 0.4399375532749499,
+    "RMSE": 0.5848609394077998
+  },
+  "val_classification_uncalibrated": {
+    "n": 1160,
+    "AUC": 0.8781915237897333,
+    "MCC@0.5": 0.5803801512858332,
+    "Brier": 0.12967611676307808,
+    "prevalence": 0.678448275862069
+  },
+  "val_classification_calibrated_NOTE_optimistic_isotonic_fitted_on_val": {
+    "n": 1160,
+    "AUC": 0.8838413086652744,
+    "MCC@0.5": 0.6163337933586002,
+    "Brier": 0.1239524261689345,
+    "prevalence": 0.678448275862069
+  },
+  "LOCKED_TEST_regression": {
+    "n": 1160,
+    "R2": 0.6133641547941039,
+    "MAE": 0.46697410713145393,
+    "RMSE": 0.6050653706336178,
+    "R2_boot95": [
+      0.5741769468027953,
+      0.6511750433724687
+    ]
+  },
+  "LOCKED_TEST_classification_calibrated": {
+    "n": 1160,
+    "AUC": 0.8524676065436327,
+    "MCC@0.5": 0.4886954002615956,
+    "Brier": 0.1497760919810946,
+    "prevalence": 0.6836206896551724,
+    "AUC_boot95": [
+      0.8295738693566387,
+      0.8725163758332719
+    ]
+  },
+  "AD_definition": "mean Tanimoto to 5 nearest train ECFP4 neighbours",
+  "AD_threshold_5pct_train_leave_self_out": 0.5643278318586755,
+  "test_AD_inside_frac": 0.8344827586206897,
+  "descriptor_permutation_importance_val": {
+    "MW": 0.012075874589601665,
+    "logP": 0.009177584646369374,
+    "TPSA": 0.003110883500240957,
+    "HBD": 0.001502984604705726,
+    "HBA": 0.0008055533884945287,
+    "RotB": 0.000784318293777031,
+    "AromRings": 0.00222400740402402,
+    "AliphRings": 0.0018675594410641149,
+    "FracCSP3": 0.001265473804695838,
+    "AmideBonds": 0.0008817197101515184,
+    "Charge": 0.0,
+    "HeavyAtoms": 0.004265485165577454
+  },
+  "LOCKED_TEST_regression_AD_inside": {
+    "n": 968,
+    "R2": 0.6387320196566215,
+    "MAE": 0.4643919896065632,
+    "RMSE": 0.6050690397138078
+  },
+  "LOCKED_TEST_regression_AD_outside": {
+    "n": 192,
+    "R2": 0.3557623362792919,
+    "MAE": 0.4799922829861112,
+    "RMSE": 0.605046872015462
+  }
+}

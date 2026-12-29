@@ -1,0 +1,20 @@
+{
+  "title": "Validity is not enough: transfer learning, applicability domain and drug-likeness in de novo generation for Nav1.7 (SCN9A) \u2014 supplementary code, data, figures and tables",
+  "upload_type": "software",
+  "creators": [
+    {
+      "name": "Ogungbemiro, Festus O."
+    }
+  ],
+  "description": "Supplementary code, data, figures and tables for de novo generation and QSAR prioritisation for human Nav1.7 (SCN9A): Colab notebooks 00-05, ChEMBL release 37 (CHEMBL4296) curated scaffold-disjoint dataset, QSAR locked-test results, MOSES pretrain / SCN9A finetune / scratch ablations across three seeds, generated-molecule triage, Supplementary Tables S1-S12 and Figures 1-10. Fine-tuned models produced 0 compounds passing the pre-registered candidate rule and scratch models 19; candidates are prioritised hypotheses, not validated inhibitors. Large checkpoints, QSAR pickle and MOSES raw corpora are excluded and inventoried in EXCLUDED_LARGE_FILES.md.",
+  "license": "MIT",
+  "keywords": [
+    "SCN9A",
+    "Nav1.7",
+    "de novo generation",
+    "QSAR",
+    "ChEMBL",
+    "MOSES",
+    "transfer learning"
+  ]
+}

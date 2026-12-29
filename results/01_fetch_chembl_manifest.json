@@ -1,0 +1,35 @@
+{
+  "stage": "01_fetch_chembl",
+  "utc": "2026-12-27T17:48:04.503786+00:00",
+  "python": "3.13.18 (main, Oct 26 2026, 15:28:15) [GCC 13.3.0]",
+  "platform": "Linux-6.6.159+-x86_64-with-glibc2.39",
+  "package_versions": {
+    "numpy": "2.4.6",
+    "pandas": "2.2.3",
+    "scipy": "1.16.3",
+    "sklearn": "1.6.1",
+    "rdkit": "2026.09.3",
+    "torch": "2.14.1+cpu",
+    "matplotlib": "3.10.0",
+    "requests": "2.34.2"
+  },
+  "output_root": "/content/drive/MyDrive/SCN9A_rebuild_outputs",
+  "chembl_status": {
+    "activities": 24527044,
+    "chembl_db_version": "ChEMBL_37",
+    "chembl_release_date": "2026-05-01",
+    "compound_records": 3824604,
+    "disinct_compounds": 2921148,
+    "publications": 101100,
+    "status": "UP",
+    "targets": 18552
+  },
+  "target_pref_name": "Sodium channel protein type 9 subunit alpha",
+  "accessions": [
+    "Q15858"
+  ],
+  "records": 10554,
+  "file": "/content/drive/MyDrive/SCN9A_rebuild_outputs/data/raw/chembl4296_ic50.jsonl",
+  "sha256": "ecedd85c5f05c164bda617b420e79732bbcd0e57678fed37df36d2b7d54fad0b",
+  "query": "target_chembl_id=CHEMBL4296&standard_type=IC50"
+}

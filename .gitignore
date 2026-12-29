@@ -1,0 +1,8 @@
+.DS_Store
+__pycache__/
+*.pyc
+*.pt
+*.pkl
+*.npy
+moses_train_ready.smi
+moses_val_ready.smi

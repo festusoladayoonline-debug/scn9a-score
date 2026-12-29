@@ -1,0 +1,42 @@
+{
+  "stage": "03_split",
+  "utc": "2026-12-27T17:50:19.933887+00:00",
+  "python": "3.13.18 (main, Oct 26 2026, 15:28:15) [GCC 13.3.0]",
+  "platform": "Linux-6.6.159+-x86_64-with-glibc2.39",
+  "package_versions": {
+    "numpy": "2.4.6",
+    "pandas": "2.2.3",
+    "scipy": "1.16.3",
+    "sklearn": "1.6.1",
+    "rdkit": "2026.09.3",
+    "torch": "2.14.1+cpu",
+    "matplotlib": "3.10.0",
+    "requests": "2.34.2"
+  },
+  "output_root": "/content/drive/MyDrive/SCN9A_rebuild_outputs",
+  "seed": 20261227,
+  "summary": {
+    "test": {
+      "n": 1160,
+      "scaffolds": 377,
+      "pIC50_median": 6.41,
+      "frac_ge6": 0.6836206896551724
+    },
+    "train": {
+      "n": 5409,
+      "scaffolds": 1761,
+      "pIC50_median": 6.54,
+      "frac_ge6": 0.6962469957478277
+    },
+    "val": {
+      "n": 1160,
+      "scaffolds": 376,
+      "pIC50_median": 6.62,
+      "frac_ge6": 0.678448275862069
+    }
+  },
+  "seed_panel_n": 50,
+  "seed_rule": "train only, pIC50>=7, MaxMin ECFP4 diversity from most potent",
+  "split_file": "/content/drive/MyDrive/SCN9A_rebuild_outputs/data/processed/scn9a_split.csv",
+  "sha256": "742bf338bb4d53af30877fca0f09d9c453211f06e442aa50d9be90658fd2ad36"
+}

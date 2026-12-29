@@ -1,0 +1,7 @@
+device=cuda Tesla T4
+loaded mode=pretrain train=1579397 val=5000
+vocab=40 src=/content/drive/MyDrive/SCN9A_rebuild_outputs/results/vocab.json
+encodable train=2048 val=512 dropped_long=(0, 0) dropped_unknown=(0, 0) batch=512 steps/epoch=4 epochs=1
+gpu_mem_free_GB=15.5/15.6
+{'epoch': 0, 'train_tf_loss': 3.509333848953247, 'val_tf_loss': 3.1720968530036, 'val_token_acc': 0.38192466820697435, 'lr': 0.0, 'elapsed_min': 0.015634552637736002, 'grad_norm_mean': 0.7440837621688843, 'scaler_scale': 65536.0, 'val_latent_norm': 5.1006669998168945, 'eta_min_remaining_this_run': 0.0}
+PREFLIGHT OK device=cuda best_val=3.1721 ckpt_bytes=5337029 saved_to=/content/drive/MyDrive/SCN9A_rebuild_outputs/results/ae_pretrain_seed42_PREFLIGHT_best.pt

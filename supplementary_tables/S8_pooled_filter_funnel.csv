@@ -1,0 +1,9 @@
+funnel_step,finetuned,pretrain_only,scratch
+unique_novel_rows_pooled,5348,5177,1894
+AD_inside,1077,1,954
+P_active_ge_0.5,1061,1,861
+predicted_pIC50_ge_6,1061,1,858
+no_PAINS_Brenk,995,1,823
+SA_le_4.5_all_but_QED,995,1,823
+QED_ge_0.5,0,0,19
+Lipinski_le_1_final,0,0,19

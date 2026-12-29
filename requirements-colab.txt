@@ -1,0 +1,10 @@
+# Colab: torch (CUDA) is preinstalled — do NOT pip-install torch over it.
+# Notebook install cells install ONLY missing packages (in practice RDKit)
+# and stream pip output; versions actually used are recorded in every manifest.
+rdkit>=2024.9
+scikit-learn>=1.5
+pandas>=2.2
+numpy>=1.26
+scipy>=1.13
+requests>=2.32
+matplotlib>=3.8
